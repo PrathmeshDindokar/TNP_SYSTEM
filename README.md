@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Training & Placement Management System
 
 A comprehensive role-based TNP management system with Excel-like inline editing capabilities.
@@ -317,3 +318,7 @@ For issues or questions, please contact your system administrator.
 ---
 
 **Built with ❤️ for Training & Placement Offices**
+=======
+# TNP_SYSTEM
+Training and Placement Management System Project
+>>>>>>> 3dc132c578b44b36f0db72ef657662a3a065717f
